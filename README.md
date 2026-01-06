@@ -5,7 +5,7 @@
 This project is not just a dashboard; it is a **Decision Support System (DSS)** designed to simulate profitability scenarios in a volatile market. Using **DAX** and **Scenario Parameters**, it allows stakeholders to test pricing and cost strategies before implementing them.
 
 ### Technical Stack
-* **Database:** SQL Server (Data Cleaning & Modeling)
+* **Database:** Power Query
 * **Visualization:** Microsoft Power BI
 * **Logic:** DAX (Variables, SWITCH, SUMX Iterators)
 * **Analytics:** Pareto Analysis (ABC), Forecasting, Root Cause Analysis
@@ -35,3 +35,4 @@ Since this is a portfolio project and I no longer have an active Power BI Servic
 3.  Navigate to the main dashboard page.
 
 4.  **Interact:** Use the sliders on the left panel to change Price/Cost parameters and watch the "Simulated Profit Matrix" update in real-time.
+
